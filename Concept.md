@@ -1,5 +1,7 @@
 # Glypha — Concept
 
+English | [日本語](Concept.ja.md)
+
 > "Stand out of my sun."  
 > — Diogenes
 

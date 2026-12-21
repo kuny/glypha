@@ -1,5 +1,7 @@
 # Behavioral Decisions Before Design
 
+English | [日本語](DesignDecisions.ja.md)
+
 Status: Accepted. This document records the six agreed decisions that precede detailed design.
 It turns the responsibilities in Concept.md into contracts that remain meaningful when failures occur.
 

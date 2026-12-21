@@ -1,5 +1,7 @@
 # Initial Implementation Status
 
+English | [日本語](RELEASE_STATUS.ja.md)
+
 The initial software implementation is complete within the agreed scope: daily times with a fixed UTC offset, one current package, static text and images, a Go server, SQLite persistence, and a PixiJS browser renderer. This document records verification scope; it is not a hardware qualification or a published release tag.
 
 ## Completed

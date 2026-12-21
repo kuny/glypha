@@ -1,5 +1,7 @@
 # Operations
 
+English | [日本語](README.ja.md)
+
 This runbook covers one local Go server, one SQLite volume, and a browser display. Run commands from the repository root. Docker Engine/Desktop with Compose v2 is required; the browser runs on the viewing device.
 
 ## Start and stop

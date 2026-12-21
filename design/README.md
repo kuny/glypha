@@ -1,7 +1,9 @@
 # Glypha Implementation Design
 
+English | [日本語](README.ja.md)
+
 Status: The six [behavioral decisions](../DesignDecisions.md) are accepted. The initial content-to-display implementation exists; the verification document distinguishes completed checks from further acceptance work.
-All repository documentation and source comments are written in English.
+Repository documentation is available in English and Japanese. Source comments are written in English.
 
 The design keeps two components: a Go server and a renderer. SQLite is embedded server storage, not another service. The server publishes immutable content snapshots. The renderer owns its displayed resources and replaces the visible frame only after a complete successful preparation.
 

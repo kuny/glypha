@@ -1,5 +1,7 @@
 # Development Method
 
+English | [日本語](DevelopmentMethod.ja.md)
+
 Glypha was developed without a conventional software specification.
 
 The development process started with intent and invariants rather than a detailed list of functional requirements.

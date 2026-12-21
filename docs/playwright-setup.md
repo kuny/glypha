@@ -1,5 +1,7 @@
 # Setting Up Playwright for Glypha on macOS and Windows WSL
 
+English | [日本語](playwright-setup.ja.md)
+
 ## About This Guide
 
 An optional `e2e/` directory can hold Playwright tests for health checks, display inspection, screenshots, and automated execution of the renderer's 25 browser checks. Playwright MCP can also let an AI agent open Glypha in a browser and inspect its appearance.

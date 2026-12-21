@@ -1,0 +1,28 @@
+[English](PROVENANCE.txt) | 日本語
+
+フォント：Noto Sans JP
+選択スタイル：Regular、normal、ウェイト400
+Glypha描画プロファイル：noto-sans-jp-2.004-regular-400-v1
+
+配布元：Google Fonts
+リポジトリコミット：66a36c8c94b1a5d992ee4e7f392fccfe4945767c
+元ファイル名：NotoSansJP[wght].ttf
+出典：https://github.com/google/fonts/blob/66a36c8c94b1a5d992ee4e7f392fccfe4945767c/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf
+フォントバージョン：Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603
+ローカルファイル名：NotoSansJP.ttf
+SHA-256：c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f
+サイズ：9589900バイト
+
+元のフォントのバイト列は変更していません。配布元ファイルは100〜900のウェイト軸を持つ可変フォントです。
+Glyphaは400だけを提供し、フェイスのwghtバリエーションを明示的に400に設定します。
+内部ファミリー名にThinを含みますが、これは配布元の可変フォントのメタデータであり、選択した描画ウェイトではありません。
+
+サブセット化せず全フォントを同梱し、日本語とラテン文字の収録範囲を保持しています。
+ローカルから配信し、実行時にGoogle Fontsへリクエストする必要はありません。
+アップロードフォント、合成太字、合成斜体には対応しません。
+
+ライセンス：SIL Open Font License 1.1。同ディレクトリの[原文](OFL.txt)と[日本語参考訳](OFL.ja.md)を参照。
+著作権：OFL.txtとフォントに埋め込まれた元のメタデータを参照。
+
+今後のサーバー側レイアウトでも同じバイト列とwght=400のインスタンスを使う必要があります。
+ブラウザーでフォントを読み込むだけでは、グリフ収録範囲の検証やサーバー・ブラウザーの文字配置の同等性の証明にはなりません。

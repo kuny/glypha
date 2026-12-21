@@ -1,5 +1,7 @@
 # Content and Scheduling
 
+English | [日本語](content-and-scheduling.ja.md)
+
 Status: Implemented content format and scheduling core. Daily time-of-day scheduling is the selected initial use case.
 
 ## Package format

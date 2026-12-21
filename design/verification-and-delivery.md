@@ -1,5 +1,7 @@
 # Verification and Implementation Order
 
+English | [日本語](verification-and-delivery.ja.md)
+
 Status: Acceptance criteria and implementation evidence. Content compilation, SQLite publication, HTTP snapshots, and PixiJS scene rendering are implemented.
 
 ## Traceability to the models

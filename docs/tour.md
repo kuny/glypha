@@ -1,5 +1,7 @@
 # A Tour of Glypha
 
+English | [日本語](tour.ja.md)
+
 Glypha displays a static scene and changes it at daily times you choose. A scene can contain text and images on a colored background. When a new scene cannot be prepared, the browser keeps the last successful scene visible.
 
 This tour introduces the implemented content format, one small example at a time. You do not need to know Go or TypeScript to author content. You write JSON, supply any image files it references, and publish the package through HTTP.

@@ -1,5 +1,7 @@
 # Running Glypha with an AI Agent
 
+English | [日本語](using-ai-agents.ja.md)
+
 ## Introduction
 
 You can ask Claude Code or Codex, in natural language, to start Glypha and create a display. The agent can handle startup, content creation, upload, and verification. This guide describes the workflow with prompts you can reuse. For manual startup instructions and implementation details, see the [README](../README.md) and [design documentation](../design/README.md).

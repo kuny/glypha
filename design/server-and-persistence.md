@@ -1,5 +1,7 @@
 # Server and Persistence
 
+English | [日本語](server-and-persistence.ja.md)
+
 Status: Initial implementation of the [accepted decisions](../DesignDecisions.md).
 
 ## Ownership

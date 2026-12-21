@@ -1,5 +1,7 @@
 # Invariants Before Design — Alloy 6
 
+English | [日本語](README.ja.md)
+
 These models capture [Concept.md](../Concept.md) and the six accepted [design decisions](../DesignDecisions.md).
 Three models isolate individual responsibilities; an integration model covers their boundaries.
 They examine specification contracts, necessary assumptions, and counterexamples rather than proving an implementation correct.

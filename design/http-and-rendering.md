@@ -1,5 +1,7 @@
 # HTTP API and Renderer
 
+English | [日本語](http-and-rendering.ja.md)
+
 Status: Implemented protocol version 1. The renderer receives scenes, never schedules.
 
 ## Endpoints

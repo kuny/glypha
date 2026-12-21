@@ -1,5 +1,7 @@
 # Glypha
 
+English | [日本語](README.ja.md)
+
 > "Stand out of my sun."\
 > — Diogenes
 
