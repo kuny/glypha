@@ -160,6 +160,15 @@ See [operations](ops/README.md) for startup, updates, health recovery, offline b
 
 The backend is now selected as browser-based PixiJS. Noto Sans JP Regular (400) is the selected font. Target-device memory/performance trials and broader browser fault-injection coverage remain follow-up work.
 
+## Related articles
+
+Articles by the author on the design behind Glypha (in Japanese):
+
+- [デジタルサイネージ「Glypha」記事まとめ](https://qiita.com/atelier-kame/items/da316efb62fecf87b987) — collected articles on Glypha
+- [AIエージェント向けAPIを設計して分かった「自由にさせるための制約」](https://qiita.com/atelier-kame/items/b0c6262a46be8ef416e1) — constraints that set agents free
+- [Codex × MCP × Glypha：AIにデジタルサイネージを運用させてみた](https://qiita.com/atelier-kame/items/c11ade2fa797ae68cb9a) — letting an AI agent operate the signage
+- [AIに制約を守らせるのではなく、制約を破れない道具を与える](https://qiita.com/atelier-kame/items/08b433f8e44828f5da04) — tools that cannot break the constraint
+
 ## License
 
 Glypha is licensed under the [MIT License](LICENSE).

@@ -158,6 +158,15 @@ Claude CodeやCodexで起動、コンテンツ作成、アップロード、検�
 
 描画バックエンドにはブラウザーベースのPixiJSを、フォントにはNoto Sans JP Regular（400）を選定済みです。対象機器でのメモリー・性能試験と、より広範なブラウザー障害注入の検証は今後の課題です。
 
+## 関連記事
+
+Glyphaの設計の背景を書いた記事です。
+
+- [デジタルサイネージ「Glypha」記事まとめ](https://qiita.com/atelier-kame/items/da316efb62fecf87b987)
+- [AIエージェント向けAPIを設計して分かった「自由にさせるための制約」](https://qiita.com/atelier-kame/items/b0c6262a46be8ef416e1)
+- [Codex × MCP × Glypha：AIにデジタルサイネージを運用させてみた](https://qiita.com/atelier-kame/items/c11ade2fa797ae68cb9a)
+- [AIに制約を守らせるのではなく、制約を破れない道具を与える](https://qiita.com/atelier-kame/items/08b433f8e44828f5da04)
+
 ## ライセンス
 
 Glyphaは[MITライセンス](LICENSE.ja.md)で提供します。
