@@ -8,6 +8,12 @@ The server is written in Go; the browser renderer uses PixiJS 8 and TypeScript.
 
 Start with [A Tour of Glypha](docs/tour.md) for a guided introduction to text, images, daily schedules, publication, and the limits of the current format.
 
+## Let an AI try to break the signage
+
+![Radical test: five out-of-contract updates are rejected and the forecast stays on screen; a correct update then goes through](docs/demo/glypha-radical-test.gif)
+
+Five radical updates — Turtle Boy placed outside the screen, malformed JSON, a flood of giant text, GIF bytes pretending to be a PNG, and 50 rapid-fire out-of-bounds updates — are all rejected, and the last successful scene stays on screen. A correct update then goes through immediately. Out-of-contract updates never reach the screen; that is the contract Glypha is built around.
+
 ## Current implementation
 
 The first end-to-end content path is implemented:
